@@ -1,0 +1,16 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "auto-poster-ai-reviews/reviews",
+	"title": "Auto Poster AI Reviews",
+	"category": "embed",
+	"icon": "star-filled",
+	"description": "Show star ratings and reviews that update themselves.",
+	"keywords": [ "reviews", "testimonials", "rating", "stars" ],
+	"textdomain": "auto-poster-ai-reviews",
+	"attributes": {
+		"widgetId": { "type": "string", "default": "" }
+	},
+	"supports": { "html": false, "align": [ "wide", "full" ] },
+	"editorScript": "file:./index.js"
+}
